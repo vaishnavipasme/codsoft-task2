@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Quiz Maker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Online Quiz Maker</h1>
+
+        <!-- Add Question Section -->
+        <div class="create-section">
+            <h2>Create a Question</h2>
+
+            <input type="text" id="question" placeholder="Enter your question">
+
+            <input type="text" id="opt1" placeholder="Option 1">
+            <input type="text" id="opt2" placeholder="Option 2">
+            <input type="text" id="opt3" placeholder="Option 3">
+            <input type="text" id="opt4" placeholder="Option 4">
+
+            <select id="correct">
+                <option value="1">Correct Option: 1</option>
+                <option value="2">Correct Option: 2</option>
+                <option value="3">Correct Option: 3</option>
+                <option value="4">Correct Option: 4</option>
+            </select>
+
+            <button onclick="addQuestion()">Add Question</button>
+        </div>
+
+        <hr>
+
+        <!-- Start Quiz -->
+        <button id="startBtn" onclick="startQuiz()">Start Quiz</button>
+
+        <!-- Quiz Section -->
+        <div id="quizSection" class="quiz-section hidden">
+            <h2 id="quizQuestion"></h2>
+
+            <button class="optBtn" onclick="checkAnswer(1)" id="btn1"></button>
+            <button class="optBtn" onclick="checkAnswer(2)" id="btn2"></button>
+            <button class="optBtn" onclick="checkAnswer(3)" id="btn3"></button>
+            <button class="optBtn" onclick="checkAnswer(4)" id="btn4"></button>
+
+            <p id="progress"></p>
+        </div>
+
+        <!-- Score -->
+        <h2 id="score" class="hidden"></h2>
+
+    </div>
+
+<script src="script.js"></script>
+</body>
+</html>
